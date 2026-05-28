@@ -1,0 +1,17 @@
+{
+  "name": "secured-ecommerce-website",
+  "version": "1.0.0",
+  "description": "OWASP-compliant secured e-commerce website with MoMo payment integration, Google login, and 2FA",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend & npm run dev --workspace=backend",
+    "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+    "preview": "npm run preview --workspace=frontend",
+    "lint": "npm run lint --workspaces",
+    "type-check": "npm run type-check --workspaces"
+  }
+}
